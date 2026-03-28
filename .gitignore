@@ -1,0 +1,67 @@
+# Xcode
+*.xcuserstate
+*.xcuserdatad/
+*.xcscheme
+!default.xcscheme
+xcuserdata/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+
+# Build
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods
+Pods/
+!Podfile
+Podfile.lock
+
+# Swift Package Manager
+.build/
+.swiftpm/
+*.resolved
+
+# Carthage
+Carthage/Build/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Core Data
+*.mom
+*.momd
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Certificates & keys
+*.p12
+*.cer
+*.pem
+*.key
+*.mobileprovision
+AuthKey_*.p8
+GoogleService-Info.plist
+
+# Environment
+.env
+.env.*
+!.env.example
